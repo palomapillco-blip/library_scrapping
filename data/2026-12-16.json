@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T23:53:40.666Z",
+ "capturedBy": "github",
+ "comparedWith": "2026-12-15",
+ "campaign": "Cyber Wow 2026",
+ "keyword": "cyber",
+ "startDate": "2026-10-28",
+ "endDate": "2026-11-05",
+ "meta": {
+  "brands": [
+   {
+    "id": "ripley",
+    "name": "Ripley",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45206,
+    "debug": null
+   },
+   {
+    "id": "falabella",
+    "name": "Falabella",
+    "status": "ok",
+    "error": null,
+    "seen": 1,
+    "count": 1,
+    "durationMs": 16262,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "total": "~1 resultado",
+     "lang": "es"
+    }
+   },
+   {
+    "id": "sodimac",
+    "name": "Sodimac",
+    "status": "ok",
+    "error": null,
+    "seen": 1,
+    "count": 0,
+    "durationMs": 16351,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "total": "~1 resultado",
+     "lang": "es"
+    }
+   },
+   {
+    "id": "tottus",
+    "name": "Tottus",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45317,
+    "debug": null
+   },
+   {
+    "id": "wong",
+    "name": "Wong",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45557,
+    "debug": null
+   },
+   {
+    "id": "metro",
+    "name": "Metro",
+    "status": "ok",
+    "error": null,
+    "seen": 5,
+    "count": 0,
+    "durationMs": 15776,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "total": "~5 resultados",
+     "lang": "es"
+    }
+   }
+  ],
+  "ads": [
+   {
+    "id": "2246480609229769",
+    "brand": "falabella",
+    "brandName": "Falabella",
+    "group": "Grupo Falabella",
+    "advertiser": "Falabella Perú",
+    "startDate": "2026-11-26",
+    "format": "imagen",
+    "versions": "varias",
+    "text": "Descubre TVs de última generación con ofertas en este Cyber Wow en Falabella! 📺💚 Todo lo que buscas, en un solo lugar 🛍️",
+    "headline": "Hisense Televisor Hisense Qled 50 50q6n 4k Google Tv",
+    "cta": "Español",
+    "domain": "FALABELLA.COM.PE",
+    "maxDiscount": null,
+    "app": false,
+    "installments": false,
+    "landingUrl": "https://www.falabella.com.pe/falabella-pe/product/20264139/televisor-hisense-qled-50-50q6n-4k-google-tv/20264139",
+    "url": "https://www.facebook.com/ads/library/?id=2246480609229769",
+    "img": "img/meta-2246480609229769.jpg"
+   }
+  ]
+ },
+ "google": {
+  "brands": [
+   {
+    "id": "ripley",
+    "name": "Ripley",
+    "status": "error",
+    "error": "Google respondió 429",
+    "count": 0,
+    "cyber": 0,
+    "durationMs": 461
+   },
+   {
+    "id": "falabella",
+    "name": "Falabella",
+    "status": "error",
+    "error": "Google respondió 429",
+    "count": 0,
+    "cyber": 0,
+    "durationMs": 440
+   },
+   {
+    "id": "sodimac",
+    "name": "Sodimac",
+    "status": "error",
+    "error": "Google respondió 429",
+    "count": 0,
+    "cyber": 0,
+    "durationMs": 371
+   },
+   {
+    "id": "tottus",
+    "name": "Tottus",
+    "status": "error",
+    "error": "Google respondió 429",
+    "count": 0,
+    "cyber": 0,
+    "durationMs": 471
+   },
+   {
+    "id": "wong",
+    "name": "Wong",
+    "status": "error",
+    "error": "Google respondió 429",
+    "count": 0,
+    "cyber": 0,
+    "durationMs": 470
+   },
+   {
+    "id": "metro",
+    "name": "Metro",
+    "status": "error",
+    "error": "Google respondió 429",
+    "count": 0,
+    "cyber": 0,
+    "durationMs": 304
+   }
+  ],
+  "ads": []
+ }
+}

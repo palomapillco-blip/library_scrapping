@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T14:36:55.423Z",
+ "capturedBy": "local",
+ "comparedWith": "2026-12-14",
+ "campaign": "Cyber Wow 2026",
+ "keyword": "cyber",
+ "startDate": "2026-10-28",
+ "endDate": "2026-11-05",
+ "meta": {
+  "brands": [
+   {
+    "id": "ripley",
+    "name": "Ripley",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45539,
+    "debug": null
+   },
+   {
+    "id": "falabella",
+    "name": "Falabella",
+    "status": "ok",
+    "error": null,
+    "seen": 1,
+    "count": 1,
+    "durationMs": 16541,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "total": "~1 resultado",
+     "lang": "es"
+    }
+   },
+   {
+    "id": "sodimac",
+    "name": "Sodimac",
+    "status": "ok",
+    "error": null,
+    "seen": 1,
+    "count": 0,
+    "durationMs": 16355,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "total": "~1 resultado",
+     "lang": "es"
+    }
+   },
+   {
+    "id": "tottus",
+    "name": "Tottus",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45551,
+    "debug": null
+   },
+   {
+    "id": "wong",
+    "name": "Wong",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 47215,
+    "debug": null
+   },
+   {
+    "id": "metro",
+    "name": "Metro",
+    "status": "ok",
+    "error": null,
+    "seen": 6,
+    "count": 1,
+    "durationMs": 16749,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "total": "~6 resultados",
+     "lang": "es"
+    }
+   }
+  ],
+  "ads": [
+   {
+    "id": "2246480609229769",
+    "brand": "falabella",
+    "brandName": "Falabella",
+    "group": "Grupo Falabella",
+    "advertiser": "Falabella Perú",
+    "startDate": "2026-11-26",
+    "format": "imagen",
+    "versions": "varias",
+    "text": "Descubre TVs de última generación con ofertas en este Cyber Wow en Falabella! 📺💚 Todo lo que buscas, en un solo lugar 🛍️",
+    "headline": "Hisense Televisor Hisense Qled 50 50q6n 4k Google Tv",
+    "cta": "Español",
+    "domain": "FALABELLA.COM.PE",
+    "maxDiscount": null,
+    "app": false,
+    "installments": false,
+    "landingUrl": "https://www.falabella.com.pe/falabella-pe/product/20264139/televisor-hisense-qled-50-50q6n-4k-google-tv/20264139",
+    "url": "https://www.facebook.com/ads/library/?id=2246480609229769",
+    "img": "img/meta-2246480609229769.jpg"
+   },
+   {
+    "id": "29469346172721315",
+    "brand": "metro",
+    "brandName": "Metro",
+    "group": "Cencosud",
+    "advertiser": "Metro",
+    "startDate": "2026-11-06",
+    "format": "imagen",
+    "versions": "1",
+    "text": "¿Ya pensaste qué vas a servir en tu cena? 🤤 ¡Asegura tu pavo, lechón o pierna de cerdo GRATIS con tus compras en Metro! Acumular tus cupones es facilísimo. 🛒 Compra S/ 50 encarnes, frutas, verduras y más. 🎟️ Recibe un cupón de S/ 5. ✨ ¡Júntalos y llévate un pavo, lechón o pierna de cerdo! ¡Empieza a sumar cupones hoy mismo en tu próxima visita! 🏃‍♀️ Aplican T&C. Productos crudos.  www.metro.pe/legales. #TuPavoConMetro",
+    "headline": "Ofertas Cyber en Abarrotes, Electro y Bebidas | Metro.pe",
+    "cta": "Learn More",
+    "domain": "METRO.PE",
+    "maxDiscount": null,
+    "app": false,
+    "installments": false,
+    "landingUrl": "http://www.metro.pe/legales",
+    "url": "https://www.facebook.com/ads/library/?id=29469346172721315",
+    "img": "img/meta-29469346172721315.jpg"
+   }
+  ]
+ },
+ "google": {
+  "brands": [],
+  "ads": []
+ }
+}
