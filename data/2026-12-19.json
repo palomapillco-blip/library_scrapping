@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T13:03:31.901Z",
+ "capturedBy": "local",
+ "comparedWith": "2026-12-18",
+ "campaign": "Cyber Wow 2026",
+ "keyword": "cyber",
+ "startDate": "2026-10-28",
+ "endDate": "2026-11-05",
+ "meta": {
+  "brands": [
+   {
+    "id": "ripley",
+    "name": "Ripley",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45540,
+    "debug": null
+   },
+   {
+    "id": "falabella",
+    "name": "Falabella",
+    "status": "ok",
+    "error": null,
+    "seen": 1,
+    "count": 1,
+    "durationMs": 16512,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "total": "~1 resultado",
+     "lang": "es"
+    }
+   },
+   {
+    "id": "sodimac",
+    "name": "Sodimac",
+    "status": "ok",
+    "error": null,
+    "seen": 1,
+    "count": 0,
+    "durationMs": 16862,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "total": "~1 resultado",
+     "lang": "es"
+    }
+   },
+   {
+    "id": "tottus",
+    "name": "Tottus",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45906,
+    "debug": null
+   },
+   {
+    "id": "wong",
+    "name": "Wong",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 46342,
+    "debug": null
+   },
+   {
+    "id": "metro",
+    "name": "Metro",
+    "status": "ok",
+    "error": null,
+    "seen": 3,
+    "count": 0,
+    "durationMs": 17616,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "total": "~3 resultados",
+     "lang": "es"
+    }
+   }
+  ],
+  "ads": [
+   {
+    "id": "4408319819485826",
+    "brand": "falabella",
+    "brandName": "Falabella",
+    "group": "Grupo Falabella",
+    "advertiser": "Falabella Perú",
+    "startDate": "2026-07-14",
+    "format": "imagen",
+    "versions": "varias",
+    "text": "¡Transforma tu hogar con lo mejor en deco este Cyber Wow en Falabella! 🏡✨ Descubre artículos únicos para darle vida a tus espacios con ofertas exclusivas que no te puedes perder 💚",
+    "headline": "Buckingham Lampara de Escritorio USB Touch Minimalista Escritorio Celular Blanco",
+    "cta": "Español",
+    "domain": "FALABELLA.COM.PE",
+    "maxDiscount": null,
+    "app": false,
+    "installments": false,
+    "landingUrl": "https://www.falabella.com.pe/falabella-pe/product/116002068/Lampara-de-Escritorio-USB-Touch-Minimalista-Escritorio-Celular-Blanco/116002069",
+    "url": "https://www.facebook.com/ads/library/?id=4408319819485826",
+    "img": "img/meta-4408319819485826.jpg"
+   }
+  ]
+ },
+ "google": {
+  "brands": [],
+  "ads": []
+ }
+}

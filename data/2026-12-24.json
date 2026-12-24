@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T15:13:40.853Z",
+ "capturedBy": "local",
+ "comparedWith": "2026-12-23",
+ "campaign": "Cyber Wow 2026",
+ "keyword": "cyber",
+ "startDate": "2026-10-28",
+ "endDate": "2026-11-05",
+ "meta": {
+  "brands": [
+   {
+    "id": "ripley",
+    "name": "Ripley",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45584,
+    "debug": null
+   },
+   {
+    "id": "falabella",
+    "name": "Falabella",
+    "status": "ok",
+    "error": null,
+    "seen": 1,
+    "count": 1,
+    "durationMs": 16489,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "total": "~1 resultado",
+     "lang": "es"
+    }
+   },
+   {
+    "id": "sodimac",
+    "name": "Sodimac",
+    "status": "ok",
+    "error": null,
+    "seen": 1,
+    "count": 0,
+    "durationMs": 16400,
+    "debug": {
+     "clicks": 0,
+     "scrolls": 5,
+     "buttonsAfterLast": [],
+     "cardsByStep": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "total": "~1 resultado",
+     "lang": "es"
+    }
+   },
+   {
+    "id": "tottus",
+    "name": "Tottus",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45920,
+    "debug": null
+   },
+   {
+    "id": "wong",
+    "name": "Wong",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45920,
+    "debug": null
+   },
+   {
+    "id": "metro",
+    "name": "Metro",
+    "status": "error",
+    "error": "page.waitForFunction: Timeout 45000ms exceeded.",
+    "seen": 0,
+    "count": 0,
+    "durationMs": 45529,
+    "debug": null
+   }
+  ],
+  "ads": [
+   {
+    "id": "4408319819485826",
+    "brand": "falabella",
+    "brandName": "Falabella",
+    "group": "Grupo Falabella",
+    "advertiser": "Falabella Perú",
+    "startDate": "2026-07-14",
+    "format": "imagen",
+    "versions": "varias",
+    "text": "¡Transforma tu hogar con lo mejor en deco este Cyber Wow en Falabella! 🏡✨ Descubre artículos únicos para darle vida a tus espacios con ofertas exclusivas que no te puedes perder 💚",
+    "headline": "Xiaomi Xiaomi Mi Bedside Lamp 2 Mjctd02Yl Lámpara Inteligente RGB WiFi Control App Luz Nocturna",
+    "cta": "Español",
+    "domain": "FALABELLA.COM.PE",
+    "maxDiscount": null,
+    "app": true,
+    "installments": false,
+    "landingUrl": "https://www.falabella.com.pe/falabella-pe/product/115772645/Mi-Bedside-Lamp-2-Lampara-MJCTD02YL/115772646",
+    "url": "https://www.facebook.com/ads/library/?id=4408319819485826",
+    "img": "img/meta-4408319819485826.jpg"
+   }
+  ]
+ },
+ "google": {
+  "brands": [],
+  "ads": []
+ }
+}
